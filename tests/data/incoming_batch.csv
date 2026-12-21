@@ -1,0 +1,17 @@
+applicant_id,age,gender,income,employment_years,credit_score,loan_amount,loan_term_months,open_loans,region,purpose,default
+91001,45,F,140900,9.2,802,409000,12,2,West,business,0
+91002,62,M,77200,,809,260000,24,0,South,vehicle,0
+91003,40,F,105400,,638,219000,12,1,East,education,0
+91004,38,M,113600,6.0,727,313000,48,3,West,medical,1
+91005,210,M,136500,13.9,804,589000,36,2,North,medical,0
+91006,23,M,57600,0,493,477000,60,4,Central,medical,1
+91007,58,F,147500,11.6,619,676000,24,4,Central,business,1
+91008,58,F,105300,10.6,493,460000,60,1,South,education,0
+91009,24,M,114700,4.0,701,767000,36,0,South,home,1
+91010,sixty,F,97000,0,853,814000,60,4,East,business,0
+91011,27,M,118700,3.3,637,148000,12,3,NORTH ,medical,0
+91012,28,F,140700,0.7,707,391000,36,3,South,education,0
+91013,29,F,57700,5.6,685,862000,36,0,North,business,0
+91014,62,M,21300,13.2,757,868000,48,1,East,business,0
+91015,27,F,48000,0.8,735,822000,12,1,West,vehicle,0
+91016,29,M,91400,1.0,572,405000,12,0,  CENTRAL ,home,0
